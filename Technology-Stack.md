@@ -81,7 +81,7 @@ The `.col-12` class seen in both of the above `<div>` elements makes it so that 
 * Bootstrap also provides out-of-the-box professional styling that makes it easy to quickly build good looking interfaces. For example it's [Jumbotron](../blob/master/src/views/Settings.vue#L3), [Spinner](../blob/master/src/views/Login.vue#L42) and [Card](../blob/master/src/views/Login.vue#L3)
 ## CSS Format
 * The CSS styles are defined inside of each component with the scoped attribute included
-* The scoped attribute restricts the styles defined within the component to be referenced from outside of it. This helps avoid conflicts that occur when two classes are defined with the same name
+* The scoped attribute restricts the styles defined within the component from being referenced outside of it. This helps avoid conflicts that occur when two classes are defined with the same name
 * An example can be seen in the [Settings.vue](../blob/master/src/views/Settings.vue#L262) view
 ```html
 <style scoped>
