@@ -64,21 +64,6 @@ register(user) {
 * Via the `v-validate="'required|min:3|max:40'"` attribute, VeeValidate ensures this input field is not null and is between three and 40 characters upon submission
 * When the form is submitted, VeeValidate will evaluate the inputs via the `this.$validator.validate()` call. If there are any issues, they will be placed in an `errors` object, which is then detected in the template and displayed for the User. If the form is submitted without any errors, the `isValid` parameter will return `true` and the User Interface can proceed
 # Styling
-## [Bootstrap](https://getbootstrap.com/)
-* Bootstrap provides a prebuilt grid system that makes implementing a responsive User Interface very easy. With Bootstrap, customizing views based on screen size is as easy as adding a class to an element
-* An example can be seen in the [Settings.vue](../blob/master/src/views/Settings.vue#L14) view:
-```html
-<div class="row">
-  <div class="col-12 col-md-3">
-  ...
-  </div>
-  <div class="col-12 col-md-9">
-  ...
-  </div>
-</div>
-```
-The `.col-12` class seen in both of the above `<div>` elements makes it so that each element will span an entire row. None of its sibling elements will be to it's left or right. The `.col-md-<integer between 1 and 12>` class means that this class will take priority when the screen width is of size medium or larger (unless otherwise specified). In Bootstrap a screen is size 'medium' when the screen width is >= 768px. The `.col-md-3` class establishes that when the screen width is of 'medium' size or larger, the `<div>` needs to be 1/4 of it's parent element's width. As such, the corresponding sibling `<div>`, which contains the `.col-md-9` class, needs to occupy 3/4 of it's parent element's width. This makes it so when the screen is size medium or larger the two elements will be inline. This is an example of how easy it is to customize a User Interface's layout based on it's browser's environment
-* Bootstrap also provides out-of-the-box professional styling that makes it easy to quickly build good looking interfaces. For example it's [Jumbotron](../blob/master/src/views/Settings.vue#L3), [Spinner](../blob/master/src/views/Login.vue#L42) and [Card](../blob/master/src/views/Login.vue#L3)
 ## CSS Format
 * The CSS styles are defined inside of each component with the scoped attribute included
 * The scoped attribute restricts the styles defined within the component from being referenced outside of it. This helps avoid conflicts that occur when two classes are defined with the same name
@@ -96,6 +81,21 @@ The `.col-12` class seen in both of the above `<div>` elements makes it so that 
 If another element within the application has a class called `.error-settings-page`, the styles defined above would not be used on it
 * W3 says that the scoped style attribute is deprecated, but the [Vue website recommends](https://vuejs.org/api/sfc-css-features.html#scoped-css) using it
   * An alternative to using scoped CSS would be to use CSS modules, or the shadow-DOM
+## [Bootstrap](https://getbootstrap.com/)
+* Bootstrap provides a prebuilt grid system that makes implementing a responsive User Interface very easy. With Bootstrap, customizing views based on screen size is as easy as adding a class to an element
+* An example can be seen in the [Settings.vue](../blob/master/src/views/Settings.vue#L14) view:
+```html
+<div class="row">
+  <div class="col-12 col-md-3">
+  ...
+  </div>
+  <div class="col-12 col-md-9">
+  ...
+  </div>
+</div>
+```
+The `.col-12` class seen in both of the above `<div>` elements makes it so that each element will span an entire row. None of its sibling elements will be to it's left or right. The `.col-md-<integer between 1 and 12>` class means that this class will take priority when the screen width is of size medium or larger (unless otherwise specified). In Bootstrap a screen is size 'medium' when the screen width is >= 768px. The `.col-md-3` class establishes that when the screen width is of 'medium' size or larger, the `<div>` needs to be 1/4 of it's parent element's width. As such, the corresponding sibling `<div>`, which contains the `.col-md-9` class, needs to occupy 3/4 of it's parent element's width. This makes it so when the screen is size medium or larger the two elements will be inline. This is an example of how easy it is to customize a User Interface's layout based on it's browser's environment
+* Bootstrap also provides out-of-the-box professional styling that makes it easy to quickly build good looking interfaces. For example it's [Jumbotron](../blob/master/src/views/Settings.vue#L3), [Spinner](../blob/master/src/views/Login.vue#L42) and [Card](../blob/master/src/views/Login.vue#L3)
 ## [Font Awesome](https://fontawesome.com/)
 * Font Awesome is the Internet's icon library and toolkit, used by millions of designers, and content creators
 * Font Awesome Icons are used throughout the application
