@@ -104,3 +104,13 @@ The `.col-12` class seen in both of the above `<div>` elements makes it so that 
 ```html
 <font-awesome-icon icon="sign-out-alt" />
 ```
+# Testing
+## Unit Tests
+* The Major Manager UI is built with the [Vue Mocha plugin](https://cli.vuejs.org/core-plugins/unit-mocha.html) `@vue/cli-plugin-unit-mocha` that provides unit tests through the use of Mocha and Chai
+* Mocha is an open-source javaScript test framework that runs on Node.js and in the browser. It enables asynchronous testing
+* Chai is an open-source BDD/TDD assertion library for node and the browser that can be paired with any javaScript testing framework
+* Unit tests can be run via the `npm run test:unit` command from the project's root directory
+## End to End Tests
+* Scaffolding to use the [Vue Nightwatch plugin](https://cli.vuejs.org/core-plugins/e2e-nightwatch.html) `@vue/cli-plugin-e2e-nightwatch` for e2e tests came out of the box when configuring the Vue application
+* Nightwatch provides fast, easy and reliable end-to-end testing
+* E2E tests can be run via the `npm run test:e2e` command from the project's root directory
