@@ -5,11 +5,11 @@ This section explains the technology used in the Major Manager User Interface an
 * Provides a declarative (extends standard HTML with a template syntax) and component-based (uses JavaScript and state to dynamically display data) programming model that helps you efficiently develop User Interfaces
 * Works closely with Vue Router and Vuex to provide efficient routing and state management
 # [Vue Router](https://router.vuejs.org/)
-* Offical router for Vue.js
+* Official router for Vue.js
 * Connect the Vue Router to Vue.js in the [/src/main.js](../blob/master/src/main.js) file
 * Map routes to components in the [/src/router/index.js](../blob/master/src/router/index.js) file
 * `router-link` component allows Vue Router to change the URL without reloading the page 
-* Example can be seen in the navbar in the [/src/App.vue](../blob/master/src/App.vue) file
+* Example can be seen in the navbar in [/src/App.vue](../blob/master/src/App.vue)
 ```html
 <router-link to="/home">
 ```
@@ -18,7 +18,7 @@ This section explains the technology used in the Major Manager User Interface an
 * State management pattern and library for Vue.js applications
 * Central state store for all the components in an application
 * Vuex provides rules to ensure that the state can only be mutated in a predictable fashion
-* Vuex Store is passed to Vue in [/src/main.js](../blob/master/src/main.js#L38) file
+* Vuex Store is passed to Vue in the [/src/main.js](../blob/master/src/main.js#L38) file
 * An example of when it is used is in the `logOut` function in [/src/App.vue](../blob/master/src/App.vue#L127) file
 ```js
 this.$store.dispatch('auth/logout')
@@ -94,7 +94,7 @@ If another element within the application has a class called `.error-settings-pa
   </div>
 </div>
 ```
-The `.col-12` class seen in both of the above `<div>` elements makes it so that each element will span an entire row. None of its sibling elements will be to it's left or right. The `.col-md-<integer between 1 and 12>` class means that this class will take priority when the screen width is of size medium or larger (unless otherwise specified). In Bootstrap a screen is size 'medium' when the screen width is >= 768px. The `.col-md-3` class establishes that when the screen width is of 'medium' size or larger, the `<div>` needs to be 1/4 of it's parent element's width. As such, the corresponding sibling `<div>`, which contains the `.col-md-9` class, needs to occupy 3/4 of it's parent element's width. This makes it so when the screen is size medium or larger the two elements will be inline. This is an example of how easy it is to customize a User Interface's layout based on it's browser's environment
+The `.col-12` class seen in both of the above `<div>` elements makes it so that each element will span an entire row. None of its sibling elements will be to it's left or right. The `.col-md-<integer between 1 and 12>` class means that this class will take priority when the screen width is of size medium or larger (unless otherwise specified). In Bootstrap a screen is size 'medium' when the screen width is >= 768px. The `.col-md-3` class establishes that when the screen width is of 'medium' size or larger, the `<div>` needs to be 1/4 of it's parent element's width. As such, the corresponding sibling `<div>`, which contains the `.col-md-9` class, needs to occupy 3/4 of it's parent element's width. This makes it so when the screen is size medium or larger the two elements will be inline. This example shows how easy the Bootstrap flexbox grid makes it to provide User Interfaces with custom responsive designs
 * Bootstrap also provides out-of-the-box professional styling that makes it easy to quickly build good looking interfaces. For example it's [Jumbotron](../blob/master/src/views/Settings.vue#L3), [Spinner](../blob/master/src/views/Login.vue#L42) and [Card](../blob/master/src/views/Login.vue#L3)
 ## [Font Awesome](https://fontawesome.com/)
 * Font Awesome is the Internet's icon library and toolkit, used by millions of designers, and content creators
