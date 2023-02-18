@@ -5,6 +5,8 @@ This section details the stack used to deploy the Major Manager user interface
 * `npm run deploy` uses the AWS CLI to populate S3 with it's latest production build
 # [Amazon CloudFront](https://aws.amazon.com/cloudfront/)
 * CloudFront is a Content Delivery Network (CDN) service built for high performance, security, and developer convenience
-* Major Manager uses AWS CloudFront to serve the S3 bucket securely with `https`
-* A SSL certificate, obtained from AWS's Certificate Manger, is used by CloudFront to serve the interface as `https`
-# Route 53
+* A SSL certificate, obtained from AWS's [Certificate Manger](https://aws.amazon.com/certificate-manager/) (ACM), is used by CloudFront to serve the S3 bucket securely with `https`
+## [Route 53](https://aws.amazon.com/route53/)
+* A highly available and scalable Domain Name System (DNS) web service
+* Connects user requests to internet applications running on AWS or on-premises
+* 
