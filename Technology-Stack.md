@@ -40,11 +40,12 @@ register(user) {
 }
 ```
 # Form Validation
-* The [vee-validate](https://vee-validate.logaretm.com/v4/) library is used for our various form validation needs
+## [Vee-Validate](https://vee-validate.logaretm.com/v4/)
+* The Vee-Validate library is used for our various form validation needs
 * VeeValidate is a popular Vue.js form library
 * It takes care of value tracking, validation, errors, submissions and more
 * VeeValidate is initialized in the [/src/main.js](../blob/master/src/main.js#L31) file
-* A good example of VeeValidate in use can be found in the [Register.vue](../blob/master/src/views/Register.vue#L11) view
+* A good example of VeeValidate in use can be found in the [Register.vue](../blob/master/src/views/Register.vue) view
 ```html
 <div class="form-group">
   <label for="team_name">Team Name</label>
@@ -63,6 +64,10 @@ register(user) {
 ```
 * Via the `v-validate="'required|min:3|max:40'"` attribute, VeeValidate ensures this input field is not null and is between three and 40 characters upon submission
 * When the form is submitted, VeeValidate will evaluate the inputs via the `this.$validator.validate()` call. If there are any issues, they will be placed in an `errors` object, which is then detected in the template and displayed for the User. If the form is submitted without any errors, the `isValid` parameter will return `true` and the User Interface can proceed
+## [reCAPTCHA](https://developers.google.com/recaptcha/docs/display)
+* Google's reCAPTCHA widget is used on the [Registration page](../blob/master/src/views/Register.vue) to make sure that Users signing up for an account are real humans. Fake accounts were being made by non-humans. In order to combat this, the reCAPTCHA widget was implemented as a required step to the Registration process. When clicked, the service is able to decipher if the User is a real Human or not
+* To implement the widget, an account has to be made on the reCAPTCHA website. The [vue-recaptcha](https://www.npmjs.com/package/vue-recaptcha) package is then used to display a reCAPTCHA component that is configured with the given site key. Now, when the checkbox is clicked, an API call is made to the server (`/recaptcha/validate`) that tells the User Interface if the test passed or failed
+* To integrate the reCAPTCHA widget with the form validation, a flag (`this.recaptcha.verified`) is set that holds the status of the service. When the form is submitted, the flag's status is checked and only passes when all fields in the form are complete
 # Styling
 ## CSS Format
 * The CSS styles are defined inside of each component with the scoped attribute included
