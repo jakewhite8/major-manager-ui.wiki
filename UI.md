@@ -16,6 +16,12 @@
 ![clickableRowTableComponent](https://github.com/jakewhite8/major-manager-ui/assets/5599320/ab7de609-659e-4594-8888-c218d3bc68fb)
 * In this example, clicking on a Tournament navigates the User to the Leaderboard of the selected Tournament
 * The component receives three required properties and one optional one. `rowData` is an array of objects which contains the data that will populate the table. The `headers` property is an array comprised of strings holding the title of each column in the table. The `columns` property contains an array of strings that reference the keys needed from the `rowData` objects used to populate the table. Lastly, the ClickableRowTable component receives an optional `onClickFunction` property that is executed when a row in the table has been clicked on. For now, the onClickFunction is only used to navigate the User to the clicked upon Tournament's leaderboard, but could be used for other functionality
-## PageTitle
-## Past Tournaments Table
-## Show All Button
+## [PageTitle](../blob/master/src/components/PageTitle.vue)
+* The PageTitle component is used to provide consistency between each Page's Title
+![PageTitle-component](https://github.com/jakewhite8/major-manager-ui/assets/5599320/6e469a24-ef97-4ee5-90d9-f60da089c70a)
+## [ShowAllButton](../blob/master/src/components/ShowAllButton.vue)
+* The Show All button is used to display and hide the contents of accordion sections throughout the application
+* An example can be seen on a Tournament's leaderboard page:
+![ShowAllButton-component](https://github.com/jakewhite8/major-manager-ui/assets/5599320/b848d54d-6040-4994-9cee-fee79dc2fc6e)
+* Clicking the button here would display each User's Team. Clicking it a second time would hide each User's Team
+* The component receives two required properties; a boolean `hiddenStatus` and a `showAllButtonFunction` function. The `hiddenStatus` variable is used to display the correct button icon; an eye when the button should open all accordion sections and an eye with a slash when closing all accordion sections. The `showAllButtonFunction` property is used to toggle the accordions displayed state
