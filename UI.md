@@ -10,7 +10,7 @@
 * If all of this successful, the user is directed to the profile page. Otherwise, an error message is displayed and the user remains on the login page.
 * When the user clicks on the Login button, the button is disabled and a spinner is shown while the UI waits to hear back from the server.
 # Components
-## Clickable Row Table
+## [Clickable Row Table](../blob/master/src/components/ClickableRowTable.vue)
 * The Clickable Row Table component is used throughout the application to display tables
 * An example of one can be seen on the League Leaderboard page:
 ![clickableRowTableComponent](https://github.com/jakewhite8/major-manager-ui/assets/5599320/ab7de609-659e-4594-8888-c218d3bc68fb)
